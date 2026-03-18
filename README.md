@@ -2,6 +2,8 @@
 
 `pardalsalcap/linter-translations` extrae a package reusable el gestor de traducciones para aplicaciones Laravel basadas en Linter / Filament.
 
+v5 supports Filament 5
+
 ## Qué resuelve
 
 - Persistencia de traducciones en tabla `language_lines`
