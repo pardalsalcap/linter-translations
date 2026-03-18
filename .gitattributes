@@ -1,0 +1,6 @@
+/.github export-ignore
+/.idea export-ignore
+/tests export-ignore
+/vendor export-ignore
+/.phpunit.result.cache export-ignore
+/EXTRACTION_NOTES.md export-ignore
